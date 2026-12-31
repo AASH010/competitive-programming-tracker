@@ -8,12 +8,9 @@ A personal training database and diagnosis system that syncs itself with Codefor
 
 <<<<<<< HEAD
 <!--CF:START-->
-| Codeforces | [LordOfTheSequence](https://codeforces.com/profile/LordOfTheSequence) |
-|---|---|
-| Official rating | 884 (Newbie) |
-| Max rating | 884 (Newbie) |
-| Unique problems solved | 51 |
-| Estimated skill | 950 · Low (preliminary) |
+![competitive-programming-tracker](assets/banner.svg)
+
+[![Codeforces profile](assets/card.svg)](https://codeforces.com/profile/LordOfTheSequence)
 <!--CF:END-->
 
 =======
