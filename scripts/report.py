@@ -129,16 +129,6 @@ def diagnosis(summary: dict, records: dict, reviews: dict, contests: dict, histo
     return "\n".join(out) + "\n"
 
 
-def stats_block(summary: dict, handle: str) -> str:
-    est = summary["estimate"]
-    return table(["Codeforces", f"[{handle}](https://codeforces.com/profile/{handle})"], [
-        ("Official rating", f"{summary['official'] or 'Unrated'} ({rank(summary['official'])})"),
-        ("Max rating", f"{summary['max'] or '–'} ({rank(summary['max'])})"),
-        ("Unique problems solved", summary["solved"]),
-        ("Estimated skill", f"{est['value'] or '–'} · {est['confidence']}"),
-    ])
-
-
 def chart(title: str, labels: list, values: list) -> str:
     if not values:
         return ""
@@ -150,8 +140,7 @@ def chart(title: str, labels: list, values: list) -> str:
 def profile(summary: dict, info: dict, submissions: list, history: list) -> str:
     name = " ".join(filter(None, (info.get("firstName"), info.get("lastName"))))
     accepted = sum(s.get("verdict") == "OK" for s in submissions)
-    out = ["# Profile", "", '<img src="assets/profile.png" width="180" alt="profile">', "",
-           stats_block(summary, info["handle"]), "",
+    out = ["# Profile", "", "![profile card](assets/card.svg)", "",
            table(["Field", "Value"], [("Name", name or "–"), ("Organization", info.get("organization") or "–"),
                  ("Contribution", info.get("contribution", "–")), ("Total submissions", len(submissions)),
                  ("Accepted submissions", accepted), ("Rated contests", len(history))]),

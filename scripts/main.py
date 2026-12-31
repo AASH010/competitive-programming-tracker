@@ -1,9 +1,9 @@
 """Entry point: fetch, organize, analyse, write reports."""
-import json, logging, re, sys
+import json, logging, os, re, sys
 from datetime import date
 from pathlib import Path
 
-import forms, organize, report
+import cards, forms, organize, report
 from codeforces import ApiError, Codeforces
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -83,8 +83,17 @@ def run(root: Path, api) -> None:
     (root / "PROFILE.md").write_text(report.profile(summary, info, submissions, history), "utf-8")
     (root / "DIAGNOSIS.md").write_text(
         report.diagnosis(summary, records, reviews, contest_reviews, history, findings), "utf-8")
+    title = os.environ.get("GITHUB_REPOSITORY", "").split("/")[-1] or "Competitive Programming Tracker"
+    assets = root / "assets"
+    assets.mkdir(exist_ok=True)
+    photo = assets / "profile.png"
+    (assets / "banner.svg").write_text(cards.banner(title), "utf-8")
+    (assets / "card.svg").write_text(cards.card(
+        summary, info, len(history), report.rank(summary["official"]), report.rank(summary["max"]),
+        photo.read_bytes() if photo.exists() else None), "utf-8")
     readme = root / "README.md"
-    block = f"<!--CF:START-->\n{report.stats_block(summary, info['handle'])}\n<!--CF:END-->"
+    block = (f"<!--CF:START-->\n![{title}](assets/banner.svg)\n\n"
+             f"[![Codeforces profile](assets/card.svg)](https://codeforces.com/profile/{info['handle']})\n<!--CF:END-->")
     readme.write_text(re.sub(r"<!--CF:START-->.*?<!--CF:END-->", lambda _: block,
                              readme.read_text("utf-8"), flags=re.S), "utf-8")
     log.info("solved=%d reviewed=%d unresolved=%d", summary["solved"], summary["reviewed"], len(unresolved))

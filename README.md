@@ -1,9 +1,10 @@
+<!--CF:START-->
 # Competitive Programming Tracker
-
-<img src="assets/profile.png" width="140" alt="profile">
+<!--CF:END-->
 
 A personal training database and diagnosis system that syncs itself with Codeforces.
 
+<<<<<<< HEAD
 <!--CF:START-->
 | Codeforces | [LordOfTheSequence](https://codeforces.com/profile/LordOfTheSequence) |
 |---|---|
@@ -13,6 +14,8 @@ A personal training database and diagnosis system that syncs itself with Codefor
 | Estimated skill | 950 · Low (preliminary) |
 <!--CF:END-->
 
+=======
+>>>>>>> 6753d4a (update)
 [Profile](PROFILE.md) · [Diagnosis](DIAGNOSIS.md)
 
 ## Setup
