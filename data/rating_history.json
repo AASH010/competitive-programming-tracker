@@ -1,0 +1,47 @@
+[
+  {
+    "contestId": 2263,
+    "contestName": "Codeforces Round 1120 (Div. 2)",
+    "handle": "LordOfTheSequence",
+    "rank": 11181,
+    "ratingUpdateTimeSeconds": 1789234500,
+    "oldRating": 0,
+    "newRating": 367
+  },
+  {
+    "contestId": 2266,
+    "contestName": "Codeforces Round 1122 (Div. 3)",
+    "handle": "LordOfTheSequence",
+    "rank": 15136,
+    "ratingUpdateTimeSeconds": 1790010300,
+    "oldRating": 367,
+    "newRating": 619
+  },
+  {
+    "contestId": 2267,
+    "contestName": "Codeforces Round 1123 (Div. 2)",
+    "handle": "LordOfTheSequence",
+    "rank": 12706,
+    "ratingUpdateTimeSeconds": 1790355000,
+    "oldRating": 619,
+    "newRating": 760
+  },
+  {
+    "contestId": 2278,
+    "contestName": "Codeforces Round 1131 (Div. 3)",
+    "handle": "LordOfTheSequence",
+    "rank": 10827,
+    "ratingUpdateTimeSeconds": 1793465400,
+    "oldRating": 760,
+    "newRating": 854
+  },
+  {
+    "contestId": 2305,
+    "contestName": "Codeforces Round 1143 (Div. 3)",
+    "handle": "LordOfTheSequence",
+    "rank": 11854,
+    "ratingUpdateTimeSeconds": 1798132500,
+    "oldRating": 854,
+    "newRating": 884
+  }
+]

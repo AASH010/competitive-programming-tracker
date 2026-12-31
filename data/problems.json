@@ -1,0 +1,916 @@
+{
+  "443A": {
+    "id": "443A",
+    "name": "Anton and Letters",
+    "index": "A",
+    "contestId": 443,
+    "rating": 800,
+    "tags": [
+      "constructive algorithms",
+      "implementation"
+    ],
+    "date": "2026-08-09",
+    "failed": [],
+    "mode": "training",
+    "minute": null,
+    "path": "training/800/443A"
+  },
+  "709A": {
+    "id": "709A",
+    "name": "Juicer",
+    "index": "A",
+    "contestId": 709,
+    "rating": 900,
+    "tags": [
+      "implementation"
+    ],
+    "date": "2026-08-09",
+    "failed": [],
+    "mode": "training",
+    "minute": null,
+    "path": "training/900/709A"
+  },
+  "71A": {
+    "id": "71A",
+    "name": "Way Too Long Words",
+    "index": "A",
+    "contestId": 71,
+    "rating": 800,
+    "tags": [
+      "strings"
+    ],
+    "date": "2026-08-10",
+    "failed": [],
+    "mode": "training",
+    "minute": null,
+    "path": "training/800/71A"
+  },
+  "686A": {
+    "id": "686A",
+    "name": "Free Ice Cream",
+    "index": "A",
+    "contestId": 686,
+    "rating": 800,
+    "tags": [
+      "constructive algorithms",
+      "implementation"
+    ],
+    "date": "2026-08-10",
+    "failed": [],
+    "mode": "training",
+    "minute": null,
+    "path": "training/800/686A"
+  },
+  "339A": {
+    "id": "339A",
+    "name": "Helpful Maths",
+    "index": "A",
+    "contestId": 339,
+    "rating": 800,
+    "tags": [
+      "greedy",
+      "implementation",
+      "sortings",
+      "strings"
+    ],
+    "date": "2026-08-10",
+    "failed": [],
+    "mode": "training",
+    "minute": null,
+    "path": "training/800/339A"
+  },
+  "490A": {
+    "id": "490A",
+    "name": "Team Olympiad",
+    "index": "A",
+    "contestId": 490,
+    "rating": 800,
+    "tags": [
+      "greedy",
+      "implementation",
+      "sortings"
+    ],
+    "date": "2026-08-10",
+    "failed": [],
+    "mode": "training",
+    "minute": null,
+    "path": "training/800/490A"
+  },
+  "136A": {
+    "id": "136A",
+    "name": "Presents",
+    "index": "A",
+    "contestId": 136,
+    "rating": 800,
+    "tags": [
+      "implementation"
+    ],
+    "date": "2026-08-11",
+    "failed": [],
+    "mode": "training",
+    "minute": null,
+    "path": "training/800/136A"
+  },
+  "567A": {
+    "id": "567A",
+    "name": "Lineland Mail",
+    "index": "A",
+    "contestId": 567,
+    "rating": 900,
+    "tags": [
+      "greedy",
+      "implementation"
+    ],
+    "date": "2026-08-11",
+    "failed": [],
+    "mode": "training",
+    "minute": null,
+    "path": "training/900/567A"
+  },
+  "766A": {
+    "id": "766A",
+    "name": "Mahmoud and Longest Uncommon Subsequence",
+    "index": "A",
+    "contestId": 766,
+    "rating": 1000,
+    "tags": [
+      "constructive algorithms",
+      "strings"
+    ],
+    "date": "2026-08-11",
+    "failed": [],
+    "mode": "training",
+    "minute": null,
+    "path": "training/1000/766A"
+  },
+  "768A": {
+    "id": "768A",
+    "name": "Oath of the Night's Watch",
+    "index": "A",
+    "contestId": 768,
+    "rating": 900,
+    "tags": [
+      "constructive algorithms",
+      "sortings"
+    ],
+    "date": "2026-08-14",
+    "failed": [],
+    "mode": "training",
+    "minute": null,
+    "path": "training/900/768A"
+  },
+  "520A": {
+    "id": "520A",
+    "name": "Pangram",
+    "index": "A",
+    "contestId": 520,
+    "rating": 800,
+    "tags": [
+      "implementation",
+      "strings"
+    ],
+    "date": "2026-08-14",
+    "failed": [],
+    "mode": "training",
+    "minute": null,
+    "path": "training/800/520A"
+  },
+  "160A": {
+    "id": "160A",
+    "name": "Twins",
+    "index": "A",
+    "contestId": 160,
+    "rating": 900,
+    "tags": [
+      "greedy",
+      "sortings"
+    ],
+    "date": "2026-08-14",
+    "failed": [],
+    "mode": "training",
+    "minute": null,
+    "path": "training/900/160A"
+  },
+  "474A": {
+    "id": "474A",
+    "name": "Keyboard",
+    "index": "A",
+    "contestId": 474,
+    "rating": 900,
+    "tags": [
+      "implementation"
+    ],
+    "date": "2026-08-14",
+    "failed": [],
+    "mode": "training",
+    "minute": null,
+    "path": "training/900/474A"
+  },
+  "2254A": {
+    "id": "2254A",
+    "name": "Riptide",
+    "index": "A",
+    "contestId": 2254,
+    "rating": 800,
+    "tags": [
+      "implementation",
+      "sortings"
+    ],
+    "date": "2026-08-14",
+    "failed": [
+      "WRONG_ANSWER"
+    ],
+    "mode": "training",
+    "minute": null,
+    "path": "training/800/2254A"
+  },
+  "61A": {
+    "id": "61A",
+    "name": "Ultra-Fast Mathematician",
+    "index": "A",
+    "contestId": 61,
+    "rating": 800,
+    "tags": [
+      "implementation"
+    ],
+    "date": "2026-09-12",
+    "failed": [],
+    "mode": "training",
+    "minute": null,
+    "path": "training/800/61A"
+  },
+  "2263A": {
+    "id": "2263A",
+    "name": "Min Max Game",
+    "index": "A",
+    "contestId": 2263,
+    "rating": 800,
+    "tags": [
+      "games"
+    ],
+    "date": "2026-09-12",
+    "failed": [],
+    "mode": "contest",
+    "minute": 126,
+    "path": "contests/Div. 2/2263/A"
+  },
+  "617A": {
+    "id": "617A",
+    "name": "Elephant",
+    "index": "A",
+    "contestId": 617,
+    "rating": 800,
+    "tags": [
+      "math"
+    ],
+    "date": "2026-09-15",
+    "failed": [],
+    "mode": "training",
+    "minute": null,
+    "path": "training/800/617A"
+  },
+  "688B": {
+    "id": "688B",
+    "name": "Lovely Palindromes",
+    "index": "B",
+    "contestId": 688,
+    "rating": 1000,
+    "tags": [
+      "constructive algorithms",
+      "math"
+    ],
+    "date": "2026-09-15",
+    "failed": [],
+    "mode": "training",
+    "minute": null,
+    "path": "training/1000/688B"
+  },
+  "451B": {
+    "id": "451B",
+    "name": "Sort the Array",
+    "index": "B",
+    "contestId": 451,
+    "rating": 1300,
+    "tags": [
+      "implementation",
+      "sortings"
+    ],
+    "date": "2026-09-15",
+    "failed": [
+      "WRONG_ANSWER",
+      "WRONG_ANSWER",
+      "WRONG_ANSWER"
+    ],
+    "mode": "training",
+    "minute": null,
+    "path": "training/1300/451B"
+  },
+  "810B": {
+    "id": "810B",
+    "name": "Summer sell-off",
+    "index": "B",
+    "contestId": 810,
+    "rating": 1300,
+    "tags": [
+      "greedy",
+      "sortings"
+    ],
+    "date": "2026-09-16",
+    "failed": [
+      "WRONG_ANSWER"
+    ],
+    "mode": "training",
+    "minute": null,
+    "path": "training/1300/810B"
+  },
+  "2266A": {
+    "id": "2266A",
+    "name": "Good Contest",
+    "index": "A",
+    "contestId": 2266,
+    "rating": 800,
+    "tags": [
+      "greedy"
+    ],
+    "date": "2026-09-21",
+    "failed": [],
+    "mode": "contest",
+    "minute": 30,
+    "path": "contests/Div. 3/2266/A",
+    "identified_by": "name in your submissions"
+  },
+  "2266B": {
+    "id": "2266B",
+    "name": "Three Piles",
+    "index": "B",
+    "contestId": 2266,
+    "rating": 800,
+    "tags": [
+      "games",
+      "greedy",
+      "math"
+    ],
+    "date": "2026-09-21",
+    "failed": [
+      "WRONG_ANSWER"
+    ],
+    "mode": "contest",
+    "minute": 82,
+    "path": "contests/Div. 3/2266/B",
+    "identified_by": "name in your submissions"
+  },
+  "2267A": {
+    "id": "2267A",
+    "name": "Turn Into a Palindrome",
+    "index": "A",
+    "contestId": 2267,
+    "rating": 800,
+    "tags": [
+      "greedy",
+      "strings"
+    ],
+    "date": "2026-09-25",
+    "failed": [],
+    "mode": "contest",
+    "minute": 89,
+    "path": "contests/Div. 2/2267/A",
+    "identified_by": "name in your submissions"
+  },
+  "456A": {
+    "id": "456A",
+    "name": "Laptops",
+    "index": "A",
+    "contestId": 456,
+    "rating": 1100,
+    "tags": [
+      "sortings"
+    ],
+    "date": "2026-10-25",
+    "failed": [],
+    "mode": "training",
+    "minute": null,
+    "path": "training/1100/456A",
+    "identified_by": "name in your submissions"
+  },
+  "495A": {
+    "id": "495A",
+    "name": "Digital Counter",
+    "index": "A",
+    "contestId": 495,
+    "rating": 1100,
+    "tags": [
+      "implementation"
+    ],
+    "date": "2026-10-25",
+    "failed": [
+      "WRONG_ANSWER"
+    ],
+    "mode": "training",
+    "minute": null,
+    "path": "training/1100/495A",
+    "identified_by": "name in your submissions"
+  },
+  "577A": {
+    "id": "577A",
+    "name": "Multiplication Table",
+    "index": "A",
+    "contestId": 577,
+    "rating": 1000,
+    "tags": [
+      "implementation",
+      "number theory"
+    ],
+    "date": "2026-10-25",
+    "failed": [],
+    "mode": "training",
+    "minute": null,
+    "path": "training/1000/577A",
+    "identified_by": "name in your submissions"
+  },
+  "53A": {
+    "id": "53A",
+    "name": "Autocomplete",
+    "index": "A",
+    "contestId": 53,
+    "rating": 1100,
+    "tags": [
+      "implementation"
+    ],
+    "date": "2026-10-26",
+    "failed": [
+      "WRONG_ANSWER"
+    ],
+    "mode": "training",
+    "minute": null,
+    "path": "training/1100/53A",
+    "identified_by": "name in your submissions"
+  },
+  "75A": {
+    "id": "75A",
+    "name": "Life Without Zeros",
+    "index": "A",
+    "contestId": 75,
+    "rating": 1000,
+    "tags": [
+      "implementation"
+    ],
+    "date": "2026-10-26",
+    "failed": [
+      "WRONG_ANSWER"
+    ],
+    "mode": "training",
+    "minute": null,
+    "path": "training/1000/75A",
+    "identified_by": "name in your submissions"
+  },
+  "558A": {
+    "id": "558A",
+    "name": "Lala Land and Apple Trees",
+    "index": "A",
+    "contestId": 558,
+    "rating": 1100,
+    "tags": [
+      "brute force",
+      "implementation",
+      "sortings"
+    ],
+    "date": "2026-10-27",
+    "failed": [
+      "WRONG_ANSWER",
+      "WRONG_ANSWER",
+      "WRONG_ANSWER",
+      "RUNTIME_ERROR"
+    ],
+    "mode": "training",
+    "minute": null,
+    "path": "training/1100/558A",
+    "identified_by": "name in your submissions"
+  },
+  "1A": {
+    "id": "1A",
+    "name": "Theatre Square",
+    "index": "A",
+    "contestId": 1,
+    "rating": 1000,
+    "tags": [
+      "math"
+    ],
+    "date": "2026-10-27",
+    "failed": [],
+    "mode": "training",
+    "minute": null,
+    "path": "training/1000/1A",
+    "identified_by": "name in your submissions"
+  },
+  "58A": {
+    "id": "58A",
+    "name": "Chat room",
+    "index": "A",
+    "contestId": 58,
+    "rating": 1000,
+    "tags": [
+      "greedy",
+      "strings"
+    ],
+    "date": "2026-10-27",
+    "failed": [
+      "WRONG_ANSWER"
+    ],
+    "mode": "training",
+    "minute": null,
+    "path": "training/1000/58A",
+    "identified_by": "name in your submissions"
+  },
+  "479A": {
+    "id": "479A",
+    "name": "Expression",
+    "index": "A",
+    "contestId": 479,
+    "rating": 1000,
+    "tags": [
+      "brute force",
+      "math"
+    ],
+    "date": "2026-10-27",
+    "failed": [],
+    "mode": "training",
+    "minute": null,
+    "path": "training/1000/479A",
+    "identified_by": "name in your submissions"
+  },
+  "4C": {
+    "id": "4C",
+    "name": "Registration System",
+    "index": "C",
+    "contestId": 4,
+    "rating": 1300,
+    "tags": [
+      "data structures",
+      "hashing",
+      "implementation"
+    ],
+    "date": "2026-10-27",
+    "failed": [
+      "WRONG_ANSWER",
+      "WRONG_ANSWER",
+      "TIME_LIMIT_EXCEEDED"
+    ],
+    "mode": "training",
+    "minute": null,
+    "path": "training/1300/4C",
+    "identified_by": "name in your submissions"
+  },
+  "88B": {
+    "id": "88B",
+    "name": "Keyboard",
+    "index": "B",
+    "contestId": 88,
+    "rating": 1500,
+    "tags": [
+      "implementation"
+    ],
+    "date": "2026-10-28",
+    "failed": [
+      "WRONG_ANSWER"
+    ],
+    "mode": "training",
+    "minute": null,
+    "path": "training/1500/88B",
+    "identified_by": "name in your submissions"
+  },
+  "25A": {
+    "id": "25A",
+    "name": "IQ test",
+    "index": "A",
+    "contestId": 25,
+    "rating": 1300,
+    "tags": [
+      "brute force"
+    ],
+    "date": "2026-10-29",
+    "failed": [],
+    "mode": "training",
+    "minute": null,
+    "path": "training/1300/25A"
+  },
+  "279B": {
+    "id": "279B",
+    "name": "Books",
+    "index": "B",
+    "contestId": 279,
+    "rating": 1400,
+    "tags": [
+      "binary search",
+      "brute force",
+      "implementation",
+      "two pointers"
+    ],
+    "date": "2026-10-30",
+    "failed": [
+      "WRONG_ANSWER",
+      "WRONG_ANSWER",
+      "TIME_LIMIT_EXCEEDED"
+    ],
+    "mode": "training",
+    "minute": null,
+    "path": "training/1400/279B",
+    "identified_by": "name in your submissions"
+  },
+  "680B": {
+    "id": "680B",
+    "name": "Bear and Finding Criminals",
+    "index": "B",
+    "contestId": 680,
+    "rating": 1000,
+    "tags": [
+      "constructive algorithms",
+      "implementation"
+    ],
+    "date": "2026-10-30",
+    "failed": [],
+    "mode": "training",
+    "minute": null,
+    "path": "training/1000/680B",
+    "identified_by": "name in your submissions"
+  },
+  "66B": {
+    "id": "66B",
+    "name": "Petya and Countryside",
+    "index": "B",
+    "contestId": 66,
+    "rating": 1100,
+    "tags": [
+      "brute force",
+      "implementation"
+    ],
+    "date": "2026-10-30",
+    "failed": [],
+    "mode": "training",
+    "minute": null,
+    "path": "training/1100/66B",
+    "identified_by": "name in your submissions"
+  },
+  "282A": {
+    "id": "282A",
+    "name": "Bit++",
+    "index": "A",
+    "contestId": 282,
+    "rating": 800,
+    "tags": [
+      "implementation"
+    ],
+    "date": "2026-10-30",
+    "failed": [
+      "WRONG_ANSWER"
+    ],
+    "mode": "training",
+    "minute": null,
+    "path": "training/800/282A",
+    "identified_by": "name in your submissions"
+  },
+  "16B": {
+    "id": "16B",
+    "name": "Burglar and Matches",
+    "index": "B",
+    "contestId": 16,
+    "rating": 900,
+    "tags": [
+      "greedy",
+      "implementation",
+      "sortings"
+    ],
+    "date": "2026-10-30",
+    "failed": [
+      "WRONG_ANSWER"
+    ],
+    "mode": "training",
+    "minute": null,
+    "path": "training/900/16B",
+    "identified_by": "name in your submissions"
+  },
+  "2278A": {
+    "id": "2278A",
+    "name": "Fraction and Six",
+    "index": "A",
+    "contestId": 2278,
+    "rating": 800,
+    "tags": [
+      "implementation",
+      "sortings",
+      "strings"
+    ],
+    "date": "2026-10-31",
+    "failed": [
+      "WRONG_ANSWER",
+      "WRONG_ANSWER"
+    ],
+    "mode": "contest",
+    "minute": 65,
+    "path": "contests/Div. 3/2278/A"
+  },
+  "2278B": {
+    "id": "2278B",
+    "name": "Stakes and Shapes",
+    "index": "B",
+    "contestId": 2278,
+    "rating": 800,
+    "tags": [
+      "constructive algorithms",
+      "greedy"
+    ],
+    "date": "2026-10-31",
+    "failed": [],
+    "mode": "contest",
+    "minute": 117,
+    "path": "contests/Div. 3/2278/B"
+  },
+  "4A": {
+    "id": "4A",
+    "name": "Watermelon",
+    "index": "A",
+    "contestId": 4,
+    "rating": 800,
+    "tags": [
+      "brute force",
+      "math"
+    ],
+    "date": "2026-12-23",
+    "failed": [
+      "WRONG_ANSWER"
+    ],
+    "mode": "training",
+    "minute": null,
+    "path": "training/800/4A"
+  },
+  "2305A": {
+    "id": "2305A",
+    "name": "Quiet-Hour Alarm",
+    "index": "A",
+    "contestId": 2305,
+    "rating": 800,
+    "tags": [
+      "brute force",
+      "implementation",
+      "math"
+    ],
+    "date": "2026-12-24",
+    "failed": [],
+    "mode": "contest",
+    "minute": 33,
+    "path": "contests/Div. 3/2305/A",
+    "identified_by": "name in your submissions"
+  },
+  "2305B": {
+    "id": "2305B",
+    "name": "Stable Wall",
+    "index": "B",
+    "contestId": 2305,
+    "rating": 800,
+    "tags": [
+      "bitmasks",
+      "brute force",
+      "greedy",
+      "implementation",
+      "sortings"
+    ],
+    "date": "2026-12-24",
+    "failed": [
+      "TIME_LIMIT_EXCEEDED",
+      "TIME_LIMIT_EXCEEDED"
+    ],
+    "mode": "training",
+    "minute": null,
+    "path": "training/800/2305B",
+    "identified_by": "name in your submissions"
+  },
+  "2261C": {
+    "id": "2261C",
+    "name": "I Know About a Million Things",
+    "index": "C",
+    "contestId": 2261,
+    "rating": 1000,
+    "tags": [
+      "games",
+      "math"
+    ],
+    "date": "2026-12-25",
+    "failed": [
+      "WRONG_ANSWER",
+      "WRONG_ANSWER",
+      "WRONG_ANSWER",
+      "WRONG_ANSWER"
+    ],
+    "mode": "training",
+    "minute": null,
+    "path": "training/1000/2261C",
+    "identified_by": "name in your submissions"
+  },
+  "1606B": {
+    "id": "1606B",
+    "name": "Update Files",
+    "index": "B",
+    "contestId": 1606,
+    "rating": 1100,
+    "tags": [
+      "greedy",
+      "implementation",
+      "math"
+    ],
+    "date": "2026-12-25",
+    "failed": [
+      "WRONG_ANSWER",
+      "TIME_LIMIT_EXCEEDED",
+      "TIME_LIMIT_EXCEEDED",
+      "TIME_LIMIT_EXCEEDED",
+      "WRONG_ANSWER"
+    ],
+    "mode": "training",
+    "minute": null,
+    "path": "training/1100/1606B",
+    "identified_by": "name in your submissions"
+  },
+  "2285B": {
+    "id": "2285B",
+    "name": "Diverse String",
+    "index": "B",
+    "contestId": 2285,
+    "rating": 1100,
+    "tags": [
+      "combinatorics",
+      "math",
+      "strings"
+    ],
+    "date": "2026-12-28",
+    "failed": [],
+    "mode": "training",
+    "minute": null,
+    "path": "training/1100/2285B",
+    "identified_by": "name in your submissions"
+  },
+  "2276C": {
+    "id": "2276C",
+    "name": "Subarrays",
+    "index": "C",
+    "contestId": 2276,
+    "rating": 1100,
+    "tags": [
+      "math",
+      "number theory"
+    ],
+    "date": "2026-12-28",
+    "failed": [
+      "TIME_LIMIT_EXCEEDED",
+      "TIME_LIMIT_EXCEEDED",
+      "TIME_LIMIT_EXCEEDED",
+      "TIME_LIMIT_EXCEEDED",
+      "TIME_LIMIT_EXCEEDED",
+      "RUNTIME_ERROR"
+    ],
+    "mode": "training",
+    "minute": null,
+    "path": "training/1100/2276C",
+    "identified_by": "name in your submissions"
+  },
+  "435A": {
+    "id": "435A",
+    "name": "Queue on Bus Stop",
+    "index": "A",
+    "contestId": 435,
+    "rating": 1000,
+    "tags": [
+      "implementation"
+    ],
+    "date": "2026-12-31",
+    "failed": [
+      "WRONG_ANSWER",
+      "RUNTIME_ERROR",
+      "WRONG_ANSWER"
+    ],
+    "mode": "training",
+    "minute": null,
+    "path": "training/1000/435A"
+  },
+  "2294C": {
+    "id": "2294C",
+    "name": "Double Split Experiment",
+    "index": "C",
+    "contestId": 2294,
+    "rating": 1200,
+    "tags": [
+      "brute force",
+      "data structures",
+      "math"
+    ],
+    "date": "2026-12-31",
+    "failed": [
+      "WRONG_ANSWER",
+      "WRONG_ANSWER",
+      "WRONG_ANSWER",
+      "WRONG_ANSWER"
+    ],
+    "mode": "training",
+    "minute": null,
+    "path": "training/1200/2294C",
+    "identified_by": "name in your submissions"
+  }
+}

@@ -5,7 +5,12 @@
 A personal training database and diagnosis system that syncs itself with Codeforces.
 
 <!--CF:START-->
-_Waiting for the first sync. Public profile on 2026-12-31: rating 884 (Newbie), 69 problems solved._
+| Codeforces | [LordOfTheSequence](https://codeforces.com/profile/LordOfTheSequence) |
+|---|---|
+| Official rating | 884 (Newbie) |
+| Max rating | 884 (Newbie) |
+| Unique problems solved | 51 |
+| Estimated skill | 950 · Low (preliminary) |
 <!--CF:END-->
 
 [Profile](PROFILE.md) · [Diagnosis](DIAGNOSIS.md)

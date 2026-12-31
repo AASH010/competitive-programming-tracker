@@ -1,0 +1,55 @@
+[
+  {
+    "date": "2026-12-31",
+    "summary": {
+      "official": 884,
+      "max": 884,
+      "solved": 51,
+      "by_rating": {
+        "800": 20,
+        "900": 6,
+        "1000": 10,
+        "1100": 8,
+        "1200": 1,
+        "1300": 4,
+        "1400": 1,
+        "1500": 1
+      },
+      "by_tag": {
+        "implementation": 29,
+        "greedy": 13,
+        "sortings": 12,
+        "math": 12,
+        "brute force": 9,
+        "strings": 8,
+        "constructive algorithms": 7,
+        "games": 3,
+        "number theory": 2,
+        "data structures": 2,
+        "hashing": 1,
+        "binary search": 1,
+        "two pointers": 1,
+        "bitmasks": 1,
+        "combinatorics": 1
+      },
+      "reviewed": 0,
+      "ai": {
+        "independent": 0,
+        "hints": 0,
+        "substantial": 0
+      },
+      "estimate": {
+        "value": 950,
+        "range": [
+          650,
+          1250
+        ],
+        "confidence": "Low (preliminary)",
+        "contest_signal": 934,
+        "training_signal": null,
+        "contests": 5,
+        "independent_reviewed": 0
+      }
+    }
+  }
+]
