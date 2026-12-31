@@ -6,15 +6,6 @@
 
 A personal training database and diagnosis system that syncs itself with Codeforces.
 
-<<<<<<< HEAD
-<!--CF:START-->
-![competitive-programming-tracker](assets/banner.svg)
-
-[![Codeforces profile](assets/card.svg)](https://codeforces.com/profile/LordOfTheSequence)
-<!--CF:END-->
-
-=======
->>>>>>> 6753d4a (update)
 [Profile](PROFILE.md) · [Diagnosis](DIAGNOSIS.md)
 
 ## Setup
