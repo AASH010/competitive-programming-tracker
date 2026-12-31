@@ -1,13 +1,6 @@
 # Profile
 
-<img src="assets/profile.png" width="180" alt="profile">
-
-| Codeforces | [LordOfTheSequence](https://codeforces.com/profile/LordOfTheSequence) |
-|---|---|
-| Official rating | 884 (Newbie) |
-| Max rating | 884 (Newbie) |
-| Unique problems solved | 51 |
-| Estimated skill | 950 · Low (preliminary) |
+![profile card](assets/card.svg)
 
 | Field | Value |
 |---|---|
