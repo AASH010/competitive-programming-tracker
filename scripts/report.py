@@ -129,23 +129,12 @@ def diagnosis(summary: dict, records: dict, reviews: dict, contests: dict, histo
     return "\n".join(out) + "\n"
 
 
-def chart(title: str, labels: list, values: list) -> str:
-    if not values:
-        return ""
-    axis = ", ".join(f'"{x}"' for x in labels)
-    return (f'\n```mermaid\nxychart-beta\n  title "{title}"\n  x-axis [{axis}]\n'
-            f"  bar [{', '.join(map(str, values))}]\n```\n")
-
-
 def profile(summary: dict, info: dict, submissions: list, history: list) -> str:
     name = " ".join(filter(None, (info.get("firstName"), info.get("lastName"))))
     accepted = sum(s.get("verdict") == "OK" for s in submissions)
-    out = ["# Profile", "", "![profile card](assets/card.svg)", "",
-           table(["Field", "Value"], [("Name", name or "–"), ("Organization", info.get("organization") or "–"),
-                 ("Contribution", info.get("contribution", "–")), ("Total submissions", len(submissions)),
-                 ("Accepted submissions", accepted), ("Rated contests", len(history))]),
+    out = [table(["Field", "Value"], [("Name", name or "–"), ("Organization", info.get("organization") or "–"),
+           ("Contribution", info.get("contribution", "–")), ("Total submissions", len(submissions)),
+           ("Accepted submissions", accepted), ("Rated contests", len(history))]),
            "", "## Solved by rating", table(["Rating", "Solved"], list(summary["by_rating"].items())),
-           chart("Solved by rating", list(summary["by_rating"]), list(summary["by_rating"].values())),
-           chart("Rating after each contest", list(range(1, len(history) + 1)), [c["newRating"] for c in history]),
-           "## Solved by tag", table(["Tag", "Solved"], list(summary["by_tag"].items()))]
+           "", "## Solved by tag", table(["Tag", "Solved"], list(summary["by_tag"].items()))]
     return "\n".join(out) + "\n"
