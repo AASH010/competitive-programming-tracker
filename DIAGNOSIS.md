@@ -1,3 +1,10 @@
+<p align="center"><img src="assets/estimate.svg" width="480" alt="estimate"></p>
+<p align="center"><img src="assets/tags.svg" width="480" alt="tags"></p>
+<p align="center"><img src="assets/fight.svg" width="480" alt="fight"></p>
+
+<details>
+<summary>Full data</summary>
+
 # Diagnosis
 
 ## Estimated skill rating (not official)
@@ -67,3 +74,5 @@ Solved during contests (incl. virtual): 7. Median solve time: minute 82.
 
 ## Not yet established
 How you reason, and whether AI was used, cannot be known from code. Fill in `review.md` files.
+
+</details>
