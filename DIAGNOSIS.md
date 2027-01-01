@@ -14,20 +14,20 @@ Official: 884. Difference: +66.
 - Training signal: None from 0 reviewed independent solves (needs 5).
 
 ## AI dependency
-Reviewed: 0/52. Independent: 0, hints: 0, substantial help: 0.
+Reviewed: 1/52. Independent: 0, hints: 0, substantial help: 1.
 
 ## Skills (from your review forms)
 | Skill | Answers | Yes | Verdict |
 |---|---|---|---|
-| Observation | 0 | – | insufficient evidence |
-| Own main idea | 0 | – | insufficient evidence |
-| Algorithm understanding | 0 | – | insufficient evidence |
-| Proof | 0 | – | insufficient evidence |
-| Implementation | 0 | – | insufficient evidence |
-| Debugging | 0 | – | insufficient evidence |
-| Edge cases | 0 | – | insufficient evidence |
-| Complexity | 0 | – | insufficient evidence |
-| Pattern recognition | 0 | – | insufficient evidence |
+| Observation | 1 | 100% | insufficient evidence |
+| Own main idea | 1 | 0% | insufficient evidence |
+| Algorithm understanding | 1 | 100% | insufficient evidence |
+| Proof | 1 | 100% | insufficient evidence |
+| Implementation | 1 | 100% | insufficient evidence |
+| Debugging | 1 | 100% | insufficient evidence |
+| Edge cases | 1 | 100% | insufficient evidence |
+| Complexity | 1 | 100% | insufficient evidence |
+| Pattern recognition | 1 | 100% | insufficient evidence |
 
 ## Attempts (from submissions)
 | Failed verdict before AC | Count |
@@ -39,12 +39,12 @@ Reviewed: 0/52. Independent: 0, hints: 0, substantial help: 0.
 ## Tags
 | Tag | Level | Solved | Hardest | Avg fails | Independent |
 |---|---|---|---|---|---|
-| implementation | needs reviews | 30 | 1500 | 1.1 | – |
-| greedy | needs reviews | 14 | 1300 | 0.9 | – |
-| math | weak | 13 | 1200 | 1.7 | – |
+| implementation | needs reviews | 30 | 1500 | 1.1 | 0/1 |
+| greedy | needs reviews | 14 | 1300 | 0.9 | 0/1 |
+| math | weak | 13 | 1200 | 1.7 | 0/1 |
 | sortings | needs reviews | 12 | 1300 | 1.2 | – |
 | brute force | weak | 9 | 1400 | 1.6 | – |
-| constructive algorithms | needs reviews | 8 | 1000 | 0.1 | – |
+| constructive algorithms | needs reviews | 8 | 1000 | 0.1 | 0/1 |
 | strings | needs reviews | 8 | 1100 | 0.4 | – |
 | games | not enough data | 3 | 1000 | 1.7 | – |
 | number theory | not enough data | 2 | 1100 | 3.0 | – |

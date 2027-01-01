@@ -104,5 +104,58 @@
         "independent_reviewed": 0
       }
     }
+  },
+  {
+    "date": "2027-01-01",
+    "summary": {
+      "official": 884,
+      "max": 884,
+      "solved": 52,
+      "by_rating": {
+        "800": 20,
+        "900": 6,
+        "1000": 11,
+        "1100": 8,
+        "1200": 1,
+        "1300": 4,
+        "1400": 1,
+        "1500": 1
+      },
+      "by_tag": {
+        "implementation": 30,
+        "greedy": 14,
+        "math": 13,
+        "sortings": 12,
+        "brute force": 9,
+        "constructive algorithms": 8,
+        "strings": 8,
+        "games": 3,
+        "number theory": 2,
+        "data structures": 2,
+        "hashing": 1,
+        "binary search": 1,
+        "two pointers": 1,
+        "bitmasks": 1,
+        "combinatorics": 1
+      },
+      "reviewed": 1,
+      "ai": {
+        "independent": 0,
+        "hints": 0,
+        "substantial": 1
+      },
+      "estimate": {
+        "value": 950,
+        "range": [
+          650,
+          1250
+        ],
+        "confidence": "Low (preliminary)",
+        "contest_signal": 934,
+        "training_signal": null,
+        "contests": 5,
+        "independent_reviewed": 0
+      }
+    }
   }
 ]
