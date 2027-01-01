@@ -1,7 +1,8 @@
 <!--CF:START-->
-![competitive-programming-tracker](assets/banner.svg)
-
-[![Codeforces profile](assets/card.svg)](https://codeforces.com/profile/LordOfTheSequence)
+<p align="center"><img src="assets/title.svg" width="480" alt="title"></p>
+<p align="center"><img src="assets/solved.svg" width="480" alt="solved"></p>
+<p align="center"><img src="assets/hardest.svg" width="480" alt="hardest"></p>
+<p align="center"><a href="https://codeforces.com/profile/LordOfTheSequence">Codeforces profile</a></p>
 <!--CF:END-->
 
 A personal training database and diagnosis system that syncs itself with Codeforces.

@@ -1,6 +1,13 @@
-# Profile
+<p align="center"><img src="assets/hero.svg" width="480" alt="hero"></p>
+<p align="center"><img src="assets/solved.svg" width="480" alt="solved"></p>
+<p align="center"><img src="assets/hardest.svg" width="480" alt="hardest"></p>
+<p align="center"><img src="assets/bestday.svg" width="480" alt="bestday"></p>
+<p align="center"><img src="assets/fight.svg" width="480" alt="fight"></p>
+<p align="center"><img src="assets/streak.svg" width="480" alt="streak"></p>
+<p align="center"><img src="assets/rating.svg" width="480" alt="rating"></p>
 
-![profile card](assets/card.svg)
+<details>
+<summary>Full data</summary>
 
 | Field | Value |
 |---|---|
@@ -23,21 +30,6 @@
 | 1400 | 1 |
 | 1500 | 1 |
 
-```mermaid
-xychart-beta
-  title "Solved by rating"
-  x-axis ["800", "900", "1000", "1100", "1200", "1300", "1400", "1500"]
-  bar [20, 6, 10, 8, 1, 4, 1, 1]
-```
-
-
-```mermaid
-xychart-beta
-  title "Rating after each contest"
-  x-axis ["1", "2", "3", "4", "5"]
-  bar [367, 619, 760, 854, 884]
-```
-
 ## Solved by tag
 | Tag | Solved |
 |---|---|
@@ -56,3 +48,5 @@ xychart-beta
 | two pointers | 1 |
 | bitmasks | 1 |
 | combinatorics | 1 |
+
+</details>
