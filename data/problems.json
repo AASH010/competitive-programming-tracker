@@ -912,5 +912,26 @@
     "minute": null,
     "path": "training/1200/2294C",
     "identified_by": "name in your submissions"
+  },
+  "2305C": {
+    "id": "2305C",
+    "name": "Who Clapped?",
+    "index": "C",
+    "contestId": 2305,
+    "rating": 1000,
+    "tags": [
+      "constructive algorithms",
+      "greedy",
+      "implementation",
+      "math"
+    ],
+    "date": "2027-01-01",
+    "failed": [
+      "WRONG_ANSWER"
+    ],
+    "mode": "training",
+    "minute": null,
+    "path": "training/1000/2305C",
+    "identified_by": "problem id in filename"
   }
 }

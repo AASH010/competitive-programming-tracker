@@ -14,7 +14,7 @@ Official: 884. Difference: +66.
 - Training signal: None from 0 reviewed independent solves (needs 5).
 
 ## AI dependency
-Reviewed: 0/51. Independent: 0, hints: 0, substantial help: 0.
+Reviewed: 0/52. Independent: 0, hints: 0, substantial help: 0.
 
 ## Skills (from your review forms)
 | Skill | Answers | Yes | Verdict |
@@ -32,20 +32,20 @@ Reviewed: 0/51. Independent: 0, hints: 0, substantial help: 0.
 ## Attempts (from submissions)
 | Failed verdict before AC | Count |
 |---|---|
-| WRONG_ANSWER | 35 |
+| WRONG_ANSWER | 36 |
 | TIME_LIMIT_EXCEEDED | 12 |
 | RUNTIME_ERROR | 3 |
 
 ## Tags
 | Tag | Level | Solved | Hardest | Avg fails | Independent |
 |---|---|---|---|---|---|
-| implementation | needs reviews | 29 | 1500 | 1.1 | – |
-| greedy | needs reviews | 13 | 1300 | 0.8 | – |
+| implementation | needs reviews | 30 | 1500 | 1.1 | – |
+| greedy | needs reviews | 14 | 1300 | 0.9 | – |
+| math | weak | 13 | 1200 | 1.7 | – |
 | sortings | needs reviews | 12 | 1300 | 1.2 | – |
-| math | weak | 12 | 1200 | 1.8 | – |
 | brute force | weak | 9 | 1400 | 1.6 | – |
+| constructive algorithms | needs reviews | 8 | 1000 | 0.1 | – |
 | strings | needs reviews | 8 | 1100 | 0.4 | – |
-| constructive algorithms | needs reviews | 7 | 1000 | 0.0 | – |
 | games | not enough data | 3 | 1000 | 1.7 | – |
 | number theory | not enough data | 2 | 1100 | 3.0 | – |
 | data structures | not enough data | 2 | 1300 | 3.5 | – |

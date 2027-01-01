@@ -14,8 +14,8 @@
 | Name | Abdelrahman Ashraf |
 | Organization | ICPC HITU |
 | Contribution | 0 |
-| Total submissions | 115 |
-| Accepted submissions | 62 |
+| Total submissions | 117 |
+| Accepted submissions | 63 |
 | Rated contests | 5 |
 
 ## Solved by rating
@@ -23,7 +23,7 @@
 |---|---|
 | 800 | 20 |
 | 900 | 6 |
-| 1000 | 10 |
+| 1000 | 11 |
 | 1100 | 8 |
 | 1200 | 1 |
 | 1300 | 4 |
@@ -33,13 +33,13 @@
 ## Solved by tag
 | Tag | Solved |
 |---|---|
-| implementation | 29 |
-| greedy | 13 |
+| implementation | 30 |
+| greedy | 14 |
+| math | 13 |
 | sortings | 12 |
-| math | 12 |
 | brute force | 9 |
+| constructive algorithms | 8 |
 | strings | 8 |
-| constructive algorithms | 7 |
 | games | 3 |
 | number theory | 2 |
 | data structures | 2 |
